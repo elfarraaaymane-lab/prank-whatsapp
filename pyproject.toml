@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prank-whatsapp"
+version = "1.0.0"
+description = "A comprehensive Python toolkit and CLI for WhatsApp pranks and simulations"
+readme = "README.md"
+authors = [{ name = "Aymane Elfarraa" }]
+license = { text = "MIT" }
+requires-python = ">=3.8"
+keywords = ["whatsapp", "prank", "zalgo", "read-more", "fake-chat", "text-generator"]
+
+[project.scripts]
+prank-whatsapp = "prank_whatsapp.cli:main"
